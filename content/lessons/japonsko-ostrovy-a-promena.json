@@ -1,0 +1,79 @@
+{
+  "id": "japonsko-ostrovy-a-promena",
+  "scheduledFor": "2026-11-25",
+  "category": "Geografie",
+  "title": "Japonsko: ostrovy, zemětřesení a proměna společnosti",
+  "date": "2026-12-02",
+  "intro": "Japonsko si často spojujeme s Tokiem, rychlovlaky a třešňovými květy. Je to však také ostrovní země, jejíž každodennost utvářejí hory, moře, zemětřesení a rychlé stárnutí obyvatel. Její moderní dějiny ukazují, jak se země může za několik generací výrazně proměnit, aniž by přestala vést rozhovor se svou minulostí.",
+  "cover": {
+    "file": "Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
+    "alt": "Hora Fudži za jezerem Kawaguči a rozkvetlými sakurami",
+    "credit": "Midori, Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "thumbnailWidth": 960
+  },
+  "sections": [
+    {
+      "title": "Souostroví na okraji Pacifiku",
+      "text": "Japonsko leží ve východní Asii mezi Japonským mořem a Tichým oceánem. Tvoří je především čtyři velké ostrovy: Hokkaidó, Honšú, Šikoku a Kjúšú, vedle nichž leží množství menších ostrovů včetně Rjúkjú s Okinawou. Hlavním městem je Tokio. Celková rozloha činila podle japonské statistické příručky 377 976 km² (2024). Velkou část území pokrývají hory; proto se sídla, doprava i zemědělství soustřeďují do omezených pobřežních nížin a kotlin. Nejvyšší horou je sopečná Fudži, vysoká 3 776 metrů. Její kužel je geologicky mladá aktivní sopka, ale poslední erupce proběhla roku 1707. Hora je zároveň posvátným místem a kulturním symbolem, ne jen bodem na turistické mapě.\n\nPoloha přináší velké rozdíly podnebí. Severní Hokkaidó má dlouhé zasněžené zimy, zatímco subtropická Okinawa leží daleko na jihu. Léto a podzim mohou ovlivnit tajfuny. Moře je zároveň zdrojem potravy, dopravní cestou i hranicí: japonské dějiny nebyly nikdy od okolní Asie izolované, byť období vlády šógunů přísně regulovalo styky se zahraničím.",
+      "facts": [
+        {"label": "Hlavní město", "value": "Tokio"},
+        {"label": "Rozloha (2024)", "value": "377 976 km²"},
+        {"label": "Obyvatelstvo (sčítání 2025, předběžně)", "value": "123,05 milionu"},
+        {"label": "Nejvyšší hora", "value": "Fudži, 3 776 m"}
+      ],
+      "links": [
+        {"title": "Statistics Bureau of Japan — Statistical Handbook 2025", "url": "https://www.stat.go.jp/english/data/handbook/pdf/2025all.pdf"},
+        {"title": "UNESCO — Fujisan, sacred place and source of artistic inspiration", "url": "https://whc.unesco.org/en/list/1418/"}
+      ]
+    },
+    {
+      "title": "Život na rozhraní desek",
+      "text": "Japonské ostrovy leží v oblasti, kde se setkávají a podsouvají tektonické desky. Japonský meteorologický úřad vysvětluje, že zemětřesení vznikají tam, kde se pohyb desek a hornin na zlomu náhle uvolní; nejde o jev, který by šlo přesně předpovědět datem a místem. Riziko proto ovlivňuje stavební předpisy, výuku, cvičení i varovné systémy.\n\nDne 11. března 2011 zasáhlo severovýchod Honšú velké zemětřesení u pobřeží Tóhoku a následná tsunami. Katastrofa ukázala, že ochrana pobřeží a připravenost mohou snížit riziko, ale nezaručí bezpečí při mimořádně silné události. Způsobila také havárii v jaderné elektrárně Fukušima Daiiči. Přírodní proces není totéž co jeho společenské následky: o rozsahu škod rozhodují vedle síly otřesů například poloha domů, evakuace, infrastruktura a rozhodování institucí.",
+      "image": {
+        "file": "Minato_City,_Tokyo,_Japan.jpg",
+        "alt": "Pohled na čtvrť Minato v Tokiu s Tokio Tower",
+        "credit": "David Kernan, Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "thumbnailWidth": 960
+      },
+      "links": [
+        {"title": "Japan Meteorological Agency — proč a kde vznikají zemětřesení", "url": "https://www.jma.go.jp/jma/kishou/know/jishin/jishin/about_eq.html"},
+        {"title": "Japan Meteorological Agency — zemětřesení a tsunami Tóhoku 2011", "url": "https://www.data.jma.go.jp/eqev/data/2011_03_11_tohoku/"}
+      ]
+    },
+    {
+      "title": "Od šógunátu k průmyslovému státu",
+      "text": "Po staletích vlády šógunátu Tokugawa přinesl rok 1868 takzvanou obnovu Meidži. Politická moc byla formálně vrácena císaři a nové vedení začalo budovat centralizovaný stát, moderní armádu, školství a průmysl. Nešlo o bezbolestné převzetí západních vzorů: změny zasáhly postavení samurajů, daně i život na venkově. Japonsko se zároveň samo stalo imperiální mocností v Koreji, na Tchaj-wanu a jinde v Asii.\n\nExpanze a válka v Asii a Pacifiku skončily porážkou roku 1945. Po amerických atomových útocích na Hirošimu a Nagasaki a po vstupu Sovětského svazu do války Japonsko 15. srpna oznámilo přijetí podmínek kapitulace; formální podpis následoval 2. září. Nová ústava vstoupila v platnost roku 1947 a její článek 9 odmítá válku jako prostředek řešení mezinárodních sporů. Poválečný hospodářský růst proměnil zemi v jednu z největších ekonomik světa. Prasknutí cenové bubliny na počátku 90. let však připomnělo, že rychlý růst není trvalý stav.",
+      "links": [
+        {"title": "Britannica — Japonsko: dějiny a obnova Meidži", "url": "https://www.britannica.com/place/Japan/The-Meiji-Restoration"},
+        {"title": "National Diet Library — japonská ústava", "url": "https://www.ndl.go.jp/constitution/e/etc/c01.html"}
+      ]
+    },
+    {
+      "title": "Společnost, která se zmenšuje",
+      "text": "Předběžné výsledky sčítání uvádějí pro 1. říjen 2025 asi 123,05 milionu obyvatel, o 2,5 % méně než v roce 2020. Podíl lidí ve věku 65 a více let dosáhl 29,4 %. Čísla sama nevysvětlují příčiny ani neurčují jednoduché řešení: promítají se do nich nízká porodnost, délka života, bydlení, péče, zaměstnání i migrace. Důsledky jsou vidět ve školách s méně dětmi, v nedostatku pracovníků v některých regionech i v debatách o péči a automatizaci.\n\nJaponsko proto není ani neměnná tradice, ani pouze technologická výloha. Vedle šintoistických svatyní, buddhistických chrámů a divadla nó stojí popkultura, design, výzkum a obrovská města. Pozornější pohled spojuje obě stránky: tradice se uchovávají tím, že je lidé pokaždé znovu interpretují, zatímco modernizace vyrůstá z konkrétní krajiny, historie a sociálních rozhodnutí.",
+      "extra": "Zapamatujte si: japonské ostrovy nejsou jen kulisou dějin. Pohyb desek, hornatý terén a moře pomáhají vysvětlit, proč se zde soustřeďuje obyvatelstvo, proč je důležitá připravenost na katastrofy i proč má pobřeží tak výraznou roli.",
+      "links": [
+        {"title": "Statistics Bureau of Japan — předběžné výsledky sčítání 2025", "url": "https://www.stat.go.jp/english/info/news/20260625.html"}
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Statistics Bureau of Japan — Statistical Handbook 2025", "url": "https://www.stat.go.jp/english/data/handbook/pdf/2025all.pdf"},
+    {"title": "Statistics Bureau of Japan — předběžné výsledky sčítání 2025", "url": "https://www.stat.go.jp/english/info/news/20260625.html"},
+    {"title": "Japan Meteorological Agency — zemětřesení a desková rozhraní", "url": "https://www.jma.go.jp/jma/kishou/know/jishin/jishin/about_eq.html"},
+    {"title": "National Diet Library — Constitution of Japan", "url": "https://www.ndl.go.jp/constitution/e/etc/c01.html"},
+    {"title": "Encyclopaedia Britannica — obnova Meidži", "url": "https://www.britannica.com/place/Japan/The-Meiji-Restoration"}
+  ],
+  "quiz": [
+    {"question": "Které čtyři ostrovy tvoří hlavní část Japonska?", "answer": "Hokkaidó, Honšú, Šikoku a Kjúšú. Vedle nich má Japonsko mnoho menších ostrovů, například Okinawu v souostroví Rjúkjú."},
+    {"question": "Proč se velká města a doprava soustřeďují do nížin a na pobřeží?", "answer": "Velká část země je hornatá. Rovinatých ploch vhodných pro rozsáhlá sídla, zemědělství a dopravní koridory je proto relativně málo."},
+    {"question": "Proč nelze zemětřesení v Japonsku přesně předpovědět?", "answer": "Je známo, že oblast je tektonicky aktivní, ale nelze spolehlivě určit přesné datum, místo a sílu budoucího otřesu. Smysl proto má zejména připravenost a varování."},
+    {"question": "Co znamenala obnova Meidži roku 1868?", "answer": "Šlo o politický zvrat, který formálně vrátil moc císaři a odstartoval rozsáhlou modernizaci státu, armády, školství a hospodářství."},
+    {"question": "Jak se změnil počet obyvatel mezi sčítáními 2020 a 2025?", "answer": "Předběžný výsledek pro rok 2025 uvádí pokles asi o 3,1 milionu lidí, tedy o 2,5 %. Je důležité uvést rok a zdroj, protože populační odhady se průběžně upřesňují."},
+    {"question": "Proč není správné popsat Japonsko jen jako technologickou velmoc?", "answer": "Takový popis přehlíží hornatou a seizmicky aktivní krajinu, různorodé regiony, dějiny imperialismu a války i dnešní demografické a sociální výzvy."}
+  ]
+}
