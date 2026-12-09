@@ -1,0 +1,80 @@
+{
+  "id": "mali-a-mansa-musa",
+  "scheduledFor": "2026-12-02",
+  "category": "Historie",
+  "title": "Říše Mali a Mansa Músa: zlato, poušť a města vědění",
+  "date": "2026-12-09",
+  "intro": "Středověkou Afriku si evropské učebnice dlouho zjednodušovaly na prázdné místo mezi Středomořím a pobřežím Atlantiku. Říše Mali však ve 13. a 14. století spojovala savany, řeky a saharské karavanní cesty. Její nejslavnější vládce Mansa Músa vstoupil do evropských map se zlatým nugetem v ruce. Tento obraz je užitečná stopa, ale ne fotografie minulosti: o Mali se dozvídáme z ústních tradic, archeologie i zpráv cestovatelů a každá z nich má své meze.",
+  "cover": {
+    "file": "Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg",
+    "alt": "Historická kresba Mansa Músy se zlatým nugetem z Katalánského atlasu z roku 1375",
+    "credit": "připisováno Abrahamu Cresquesovi, 1375; digitální reprodukce BnF/Gallica, Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "thumbnailWidth": 960
+  },
+  "sections": [
+    {
+      "title": "Říše kolem Nigeru a Sahary",
+      "text": "Říše Mali vznikla ve 13. století v západní Africe. Tradice Mandinků spojuje její počátky se Sundiátou Keitou a vítězstvím nad soupeřící říší Sosů přibližně v letech 1230–1235. Mali nebylo státem s pevně narýsovanou hranicí na moderní mapě. Moc panovníka se šířila rozdílně silně podél řek, měst a obchodních tras; některé oblasti byly přímo spravované, jiné odváděly dávky nebo byly spojenci. To je důležité, protože mapy „největšího rozsahu“ mohou vytvářet příliš přesný dojem.",
+      "facts": [
+        {"label": "Vznik říše", "value": "přibližně 1230–1235"},
+        {"label": "Mansa", "value": "mandingský titul vládce"},
+        {"label": "Hospodářská síť", "value": "zlato, sůl, zemědělské produkty a dálkový obchod"},
+        {"label": "Klíčová řeka", "value": "Niger"}
+      ],
+      "links": [
+        {"title": "Metropolitan Museum of Art — Západní a střední Súdán, 1000–1400", "url": "https://www.metmuseum.org/toah/ht/07/afu.html"},
+        {"title": "British Museum — časová osa afrických království", "url": "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"}
+      ]
+    },
+    {
+      "title": "Proč bylo zlato tak důležité",
+      "text": "Mali leželo mezi oblastmi těžby zlata na jihu a Saharou na severu. Karavany převážely sůl, textilie a další zboží jedním směrem a zlato druhým; obchod tak propojoval západoafrická města s Maghrebem, Egyptem a širším islámským světem. Bohatství říše proto nevysvětlí jediný „zlatý poklad“, ale kontrola cest, práce mnoha lidí a schopnost vybírat dávky. Sůl nebyla vedlejší maličkost: v horkém podnebí byla cennou a obchodovatelnou surovinou.\n\nPřes Saharu se nešlo jednou přímou cestou. Karavany se pohybovaly mezi oázami a městy a jejich provoz závisel na znalosti prostředí, na velbloudech i na dohodách mezi komunitami. Představa, že Sahara byla nepřekročitelnou zdí, je proto zavádějící: byla náročným prostorem, který zároveň vytvářel spojení.",
+      "image": {
+        "file": "Djinguereber_in_Timbuktu.jpg",
+        "alt": "Hliněná mešita Djingareyber v Timbuktu",
+        "credit": "upyernoz, 2005, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "thumbnailWidth": 960
+      },
+      "links": [
+        {"title": "British Museum — Mali, zlato, sůl a Timbuktu", "url": "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"}
+      ]
+    },
+    {
+      "title": "Pouť, o níž se dozvěděl celý Středomořský svět",
+      "text": "Mansa Músa, také Kankan Músa, vládl Mali od roku 1312; přesný rok jeho úmrtí není jistý, často se uvádí přibližně 1337. V letech 1324–1325 vykonal hadždž, pouť do Mekky. Zprávy o jeho průvodu, štědrém rozdávání zlata a pobytu v Káhiře se šířily daleko za hranice Mali. Metropolitní muzeum upozorňuje, že právě tato cesta upoutala pozornost Evropy, severní Afriky i Arábie. Vyprávění o množství zlata se v pramenech liší; nejsou přesným účetnictvím a nemají se opakovat jako jisté číslo.\n\nNa Katalánském atlasu z roku 1375 sedí Mansa Músa na trůnu a drží zlato. Je to pozoruhodný doklad, že kartografové ve Španělsku o Mali věděli. Není to však věrný portrét: vznikl zhruba čtyři desetiletí po jeho pouti a podle evropských představ o panovníkovi. I tento nesoulad je lekcí o pramenech — obraz říká něco o Mali, ale také o tom, jak jej vnímali lidé daleko od něj.",
+      "links": [
+        {"title": "Metropolitan Museum of Art — Mansa Músa a pouť 1324–1325", "url": "https://www.metmuseum.org/toah/ht/07/afu.html"},
+        {"title": "Metropolitan Museum of Art — jak zobrazovat sahelskou minulost", "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past"}
+      ]
+    },
+    {
+      "title": "Timbuktu: obchod i vzdělání",
+      "text": "Timbuktu nebylo jen legendární „město zlata“. Jeho poloha u okraje Sahary a blízko Nigeru z něj činila obchodní uzel. Tradice spojuje Mansa Músův návrat z pouti s počátky mešity Djingareyber; UNESCO zároveň připomíná, že budova byla v 16. století podstatně přestavěna a rozšířena. Takové upozornění brání tomu, abychom dnešní stavbu jednoduše prohlásili za nezměněný relikt 14. století.\n\nV 15. a 16. století se Timbuktu stalo významným střediskem islámského vzdělání a rukopisné kultury. Jeho sláva tedy vyvrcholila částečně až po Mansa Músově době. Roku 1591 zasáhla oblast marocká invaze a politická převaha se už dříve přesunula k říši Songhaj. Dějiny Mali nejsou příběhem jediné „nejbohatší osoby“: ukazují, jak přírodní prostředí, obchod, víra, vzdělání a moc společně utvářely západoafrický svět.",
+      "extra": "Zapamatujte si: Mansa Músa je známý díky pouti a zlatu, ale Mali nelze pochopit bez Nigeru, saharských karavan, měst a lidí, kteří tyto sítě udržovali. Kritické čtení mapy z roku 1375 pomáhá odlišit cenný pramen od doslovného obrazu reality.",
+      "links": [
+        {"title": "UNESCO — Timbuktu, světové dědictví", "url": "https://whc.unesco.org/en/list/119/"},
+        {"title": "Library of Congress — Niger a středověké Mali na mapách", "url": "https://blogs.loc.gov/maps/2026/05/the-elusive-delta-of-the-niger-river/"}
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Metropolitan Museum of Art — Západní a střední Súdán, 1000–1400", "url": "https://www.metmuseum.org/toah/ht/07/afu.html"},
+    {"title": "Metropolitan Museum of Art — Visualizing a Sahelian Past", "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past"},
+    {"title": "British Museum — African Kingdoms Timeline", "url": "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"},
+    {"title": "UNESCO World Heritage Centre — Timbuktu", "url": "https://whc.unesco.org/en/list/119/"},
+    {"title": "Wikimedia Commons — Katalánský atlas: Mansa Músa", "url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"},
+    {"title": "Wikimedia Commons — mešita Djingareyber v Timbuktu", "url": "https://commons.wikimedia.org/wiki/File:Djinguereber_in_Timbuktu.jpg"}
+  ],
+  "quiz": [
+    {"question": "Proč nelze hranice říše Mali kreslit stejně přesně jako hranice dnešního státu?", "answer": "Moc se ve středověké říši šířila rozdílně podle míst, měst a vazeb. Některé oblasti mohly být přímo spravované, jiné spojené dávkami či spojenectvím; moderní souvislá hranice proto může klamat."},
+    {"question": "Jak spolu souvisely zlato a sůl v hospodářství Mali?", "answer": "Obě suroviny byly součástí dálkového obchodu přes Saharu. Zlato přicházelo z oblastí na jihu, sůl putovala ze saharských oblastí; spolu s dalšími statky propojovaly různé regiony."},
+    {"question": "Kdy vykonal Mansa Músa pouť do Mekky a proč je důležitá?", "answer": "V letech 1324–1325. Cesta rozšířila zprávy o Mali do severní Afriky, Arábie i Evropy a ukázala, že západní Afrika byla zapojená do rozsáhlých sítí."},
+    {"question": "Proč není kresba Mansa Músy v Katalánském atlasu jeho věrným portrétem?", "answer": "Vznikla roku 1375 v Evropě, dlouho po pouti, a vyjadřuje také evropskou představu o africkém panovníkovi. Je cenným pramenem, ale ne přímým záznamem jeho skutečné podoby."},
+    {"question": "Jak souvisí dnešní mešita Djingareyber s Mansa Músou a proč je potřeba opatrnost?", "answer": "Tradice spojuje její počátky s jeho návratem z pouti roku 1325. UNESCO ale uvádí významné přestavby v 16. století, takže stavbu nelze chápat jako nezměněný objekt z jeho doby."},
+    {"question": "Proč není správné vyprávět dějiny Mali jen jako příběh ‚nejbohatšího člověka‘?", "answer": "Takové zjednodušení zakrývá práci obchodníků, zemědělců a karavan, roli řeky Niger, měst, vzdělání i proměny politické moci. Bohatství vznikalo v sítích, ne zásluhou jediného člověka."}
+  ]
+}
