@@ -1,0 +1,97 @@
+{
+  "id": "jan-hus-a-husitske-hnuti",
+  "scheduledFor": "2026-12-09",
+  "category": "České dějiny",
+  "title": "Jan Hus a husitské hnutí: spor o víru, moc a spravedlnost",
+  "date": "2026-12-16",
+  "intro": "Jan Hus bývá připomínán především jako člověk upálený 6. července 1415 v Kostnici. Jeho příběh ale nezačíná ani nekončí hranicí. V Praze přelomu 14. a 15. století se spojily otázky víry, chování duchovenstva, univerzity i královské moci. Po Husově smrti se z reformního proudu stalo široké a vnitřně různorodé hnutí, které otřáslo českými zeměmi i Evropou.",
+  "cover": {
+    "file": "Jan_Hus.png",
+    "alt": "Historické vyobrazení Jana Husa z rukopisu Recueil d’Arras zhruba z roku 1570",
+    "credit": "Jacques de Boucq, kolem 1570; reprodukce rukopisu Recueil d’Arras, Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "thumbnailWidth": 960
+  },
+  "sections": [
+    {
+      "title": "Praha, Betlémská kaple a kritika církve",
+      "text": "Hus se narodil přibližně roku 1370 v Husinci v jižních Čechách. Studoval na pražské univerzitě, stal se mistrem a od roku 1402 kázal v Betlémské kapli. Jeho jazyk byl srozumitelný laikům a kritika mířila hlavně na mravní selhání duchovních, hromadění majetku a obchod s odpustky. Nešlo o jednoduchý spor „Češi proti Němcům“ ani o osamělého předchůdce reformace: Hus působil v době papežského schismatu, kdy se o vedení církve přeli dva, později tři papežové, a navazoval také na anglického teologa Johna Wycliffa. Spor se proto týkal i otázky, zda má mít přednost autorita papeže a církevní hierarchie, nebo Písmo vykládané jako nejvyšší měřítko.",
+      "facts": [
+        {"label": "Narození", "value": "přibližně 1370, Husinec"},
+        {"label": "Betlémská kaple", "value": "Hus zde kázal od roku 1402"},
+        {"label": "Spor o odpustky", "value": "vyhrotil se v Praze roku 1412"},
+        {"label": "Důraz v kázání", "value": "mravnost církve a autorita Písma"}
+      ],
+      "links": [
+        {"title": "Historický ústav AV ČR — panel k husitské revoluci", "url": "https://www.hiu.cas.cz/user_uploads/badatelum_i_verejnosti/pro_ucitele_dejepisu/2021_11_5_panelova_vystava_dod_stredovek/10_husitska_revoluce_1.pdf"},
+        {"title": "Encyclopaedia Britannica — Jan Hus", "url": "https://www.britannica.com/biography/Jan-Hus"}
+      ]
+    },
+    {
+      "title": "Kostnice: proces a smrt",
+      "text": "Roku 1414 odjel Hus na koncil do Kostnice, který měl řešit církevní rozkol i učení pokládané za bludné. Zikmund Lucemburský mu slíbil ochranu cesty; Hus byl však po příjezdu uvězněn. Koncil po něm žádal odvolání, Hus odmítl některé formulace obvinění i odvolání toho, co považoval za pravdivé. Byl odsouzen jako kacíř a 6. července 1415 upálen. Jeho smrt vyvolala v českých zemích protesty a dala sporu silný symbolický rozměr, ale nelze ji vykládat jako jedinou příčinu pozdější revoluce. Z pozdějších obrazů nelze vyčíst jeho skutečnou podobu ani přesný průběh každého okamžiku procesu; jsou svědectvím o tom, jak si jej další generace připomínaly.",
+      "image": {
+        "file": "Jan_Hus_at_the_Stake.jpg",
+        "alt": "Historické vyobrazení upálení Jana Husa na hranici",
+        "credit": "ilustrace z 19. století podle starší předlohy, Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "thumbnailWidth": 960
+      },
+      "links": [
+        {"title": "Encyclopaedia Britannica — Jan Hus a Kostnický koncil", "url": "https://www.britannica.com/biography/Jan-Hus/The-final-trial"},
+        {"title": "Rakouský státní archiv — vyobrazení Husovy smrti v Richenthalově kronice", "url": "https://www.oesta.gv.at/dam/jcr%3A4d35986e-f25b-4ca4-8bb7-1d0935fdde99/The%20Austrian%20State%20Archives%20Part3.pdf"}
+      ]
+    },
+    {
+      "title": "Od defenestrace k válce",
+      "text": "Husova smrt sama o sobě válku automaticky nespustila. Napětí rostlo několik let: střetávaly se náboženské představy, městská politika, šlechta i obavy z nástupu Zikmunda. Dne 30. července 1419 dav vedený kazatelem Janem Želivským vyhodil z oken Novoměstské radnice konšely; první pražská defenestrace se obvykle pokládá za začátek vojenské fáze revoluce. V roce 1420 formulovaly pražské obce Čtyři pražské artikuly, mezi nimi přijímání pod obojí způsobou — kalich se proto stal znakem umírněnějších kališníků. Artikuly žádaly také svobodné kázání Božího slova, trestání veřejných hříchů a omezení světské moci duchovenstva.",
+      "links": [
+        {"title": "Encyklopedie Prahy 2 — první pražská defenestrace", "url": "https://encyklopedie.praha2.cz/udalosti/794-defenestrace-na-novomestske-radnici"},
+        {"title": "Historický ústav AV ČR — heslo Husitská revoluce", "url": "https://biblio.hiu.cas.cz/records/f587927b-568f-4b10-b771-7cdfbac76c0b"}
+      ]
+    },
+    {
+      "title": "Husité nebyli jeden tábor",
+      "text": "Války v letech 1419–1434 nebyly jen střetem husitů s vnějšími křížovými výpravami. Vedle Pražanů a kališnické šlechty působili radikálnější táborité, orebité a další skupiny; jejich představy o církvi, majetku i uspořádání společnosti se lišily. Jan Žižka patřil k nejvýraznějším vojevůdcům. Vozová hradba, střelné zbraně a pohyblivá pěchota byly účinné hlavně díky organizaci a vhodnému terénu, nikoli jako zázračná technická novinka sama o sobě. Konflikt zároveň přinesl obléhání, plenění i násilí vůči civilistům; romantická představa nepřetržitého vítězství proto zakrývá jeho lidskou cenu.",
+      "image": {
+        "file": "Jan-zizka.jpg",
+        "alt": "Malovaný historický portrét husitského vojevůdce Jana Žižky",
+        "credit": "Jan Matejko, historická malba Jana Žižky; Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "thumbnailWidth": 500
+      },
+      "extra": "Zapamatujte si: husitství není jméno jedné armády ani jediné dnešní politické tradice. Je to souhrn různých reformních, městských, šlechtických a náboženských proudů, jejichž spor vyústil i v násilí. Právě vnitřní rozdíly vysvětlují, proč se někdejší spojenci mohli stát protivníky.",
+      "links": [
+        {"title": "World History Encyclopedia — Hussite Wars", "url": "https://www.worldhistory.org/Hussite_Wars/"},
+        {"title": "Historický ústav AV ČR — Hus, husitství, tradice a Praha", "url": "https://obchod.hiu.cas.cz/shop/monografie/hus-husitstvi-tradice-praha-od-reality-k-mytu-a-zpatky"}
+      ]
+    },
+    {
+      "title": "Lipany a dědictví",
+      "text": "V bitvě u Lipan 30. května 1434 porazila koalice umírněných kališníků a katolické šlechty radikálnější tábority a sirotky. Tím boje neskončily ze dne na den, ale změnil se poměr sil. Basilejská kompaktáta, vyjednávaná v první polovině 30. let, umožnila v českých zemích přijímání pod obojí za stanovených podmínek. Husovo dědictví se pak vykládalo protikladně: jako náboženská reforma, národní symbol, varování před rozvratem i inspirace pro pozdější reformátory. Právě proto je dobré rozlišovat dobové prameny od pozdějších mýtů a nepřenášet dnešní pojmy bez rozmyslu do středověku.",
+      "links": [
+        {"title": "Oxford Handbook of Medieval Central Europe — husitské války a Lipany", "url": "https://prussia.online/Data/Book/th/the-oxford-handbook-of-medieval-central-europe/The%20Oxford%20Handbook%20of%20Medieval%20Central%20Europe%20%282022%29%2C%20OCR.pdf"}
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Historický ústav AV ČR — panel k husitské revoluci", "url": "https://www.hiu.cas.cz/user_uploads/badatelum_i_verejnosti/pro_ucitele_dejepisu/2021_11_5_panelova_vystava_dod_stredovek/10_husitska_revoluce_1.pdf"},
+    {"title": "Encyclopaedia Britannica — Jan Hus", "url": "https://www.britannica.com/biography/Jan-Hus"},
+    {"title": "Encyklopedie Prahy 2 — první pražská defenestrace", "url": "https://encyklopedie.praha2.cz/udalosti/794-defenestrace-na-novomestske-radnici"},
+    {"title": "Historický ústav AV ČR — Hus, husitství, tradice a Praha", "url": "https://obchod.hiu.cas.cz/shop/monografie/hus-husitstvi-tradice-praha-od-reality-k-mytu-a-zpatky"},
+    {"title": "Wikimedia Commons — portrét Jana Husa", "url": "https://commons.wikimedia.org/wiki/File:Jan_Hus.png"},
+    {"title": "Wikimedia Commons — Jan Hus at the Stake", "url": "https://commons.wikimedia.org/wiki/File:Jan_Hus_at_the_Stake.jpg"},
+    {"title": "Wikimedia Commons — Jan Žižka od Jana Matejka", "url": "https://commons.wikimedia.org/wiki/File:Jan-zizka.jpg"}
+  ],
+  "quiz": [
+    {"question": "Proč nelze Husův spor popsat jen jako národnostní střet?", "answer": "Šlo také o autoritu církve, její majetek a mravní kritiku, papežské schizma, univerzitní politiku i vztah krále a stavů. Národnostní napětí hrálo roli, ale nevysvětluje celek."},
+    {"question": "Kdy a kde Jan Hus zemřel?", "answer": "6. července 1415 v Kostnici, kde jej koncil odsoudil jako kacíře a nechal upálit."},
+    {"question": "Proč je první pražská defenestrace důležitým mezníkem?", "answer": "Dne 30. července 1419 byli na Novoměstské radnici zabiti konšelé. Událost se obvykle pokládá za začátek vojenské fáze husitské revoluce."},
+    {"question": "Co vyjadřoval kalich jako symbol?", "answer": "Především požadavek přijímání pod obojí způsobou, tedy chleba i vína také pro laiky; byl znakem kališníků."},
+    {"question": "Byli všichni husité politicky a nábožensky jednotní?", "answer": "Nebyla to jednotná skupina. Pražané, kališnická šlechta, táborité, orebité a další proudy se lišily a někdy proti sobě bojovaly."},
+    {"question": "Co znamenala bitva u Lipan pro průběh hnutí?", "answer": "30. května 1434 porazila koalice umírněných kališníků a katolické šlechty radikálnější tábority a sirotky. Změnila tak poměr sil, i když konflikty a vyjednávání pokračovaly."}
+  ]
+}
