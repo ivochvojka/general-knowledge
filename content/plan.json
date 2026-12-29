@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "slavni-maliri-a-jejich-dila",
+    "title": "Slavní malíři a jejich slavná díla",
+    "category": "Výtvarné umění",
+    "summary": "Jak Leonardo da Vinci zachytil úsměv Mony Lisy a čím Vincent van Gogh rozhýbal oblohu na obraze Hvězdná noc? Na reprodukcích slavných obrazů si ukážeme, jak malíři pracovali se světlem, barvou a tahem štětce."
+  },
+  {
+    "id": "slavne-hlasky",
+    "title": "Slavné hlášky aneb Kdo to opravdu řekl?",
+    "category": "Dějiny a filozofie",
+    "summary": "Řekl Sókratés „Vím, že nic nevím“? A pronesl Galileo Galilei „A přece se točí“? U těchto i dalších slavných výroků se podíváme do pramenů a rozlišíme doložená slova, volné parafráze a pozdější legendy."
+  }
+]
